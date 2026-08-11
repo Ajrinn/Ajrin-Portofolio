@@ -12,6 +12,13 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='11' y='11' width='78' height='78' rx='6' fill='%23F7F6F3' stroke='%230A0A0A' stroke-width='6.5'/%3E%3Ctext x='50' y='73' font-family='Arial,Helvetica,sans-serif' font-size='62' font-weight='800' fill='%230A0A0A' text-anchor='middle'%3EA%3C/text%3E%3Ccircle cx='74' cy='26' r='7.5' fill='%231B8A4B'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/css/fonts.css">
 <link rel="stylesheet" href="assets/css/style.css">
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+  }
+}
+</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
 <style>
@@ -154,27 +161,12 @@ html.is-loading,html.is-loading body{overflow:hidden!important}
 <!-- sticky availability badge -->
 <a href="#contact" class="avail" id="avail"><span class="dot"></span> Available for work <span class="arrow">→</span></a>
 
-<!-- ============ FEATURED HERO PROJECT ============ -->
-<section class="wrap" style="padding-top:clamp(20px,3vw,40px)">
-  <div class="sec-head reveal">
-    <div class="lhs">
-      <span class="u-meta">Selected Work · 01</span>
-      <h2>Featured project</h2>
-    </div>
-    <div class="rhs"><span class="u-meta u-meta--3">2024</span><span class="crosshair"></span></div>
-  </div>
-  <div class="feature-hero reveal" data-d="1" id="feature-hero">
-    <div class="feature-video" id="feature-video">
-      <video id="fv-video" autoplay muted loop playsinline preload="none" aria-label="Featured showreel">
-        <source src="assets/img/Ajrin%20Showreel.mp4" type="video/mp4">
-      </video>
-    </div>
-  </div>
-</section>
-
 <!-- ============ SELECTED WORK GRID ============ -->
 <section class="wrap section-pad" id="selected" style="padding-top:clamp(40px,5vw,80px)">
-  <div class="work-grid" id="work-grid"></div>
+  <div class="work-gallery" id="feature-gallery" role="img" aria-label="3D flythrough of selected projects">
+    <noscript><img src="assets/img/project/Bukuku/bukuku.png" alt="Selected project preview" style="width:100%;height:100%;object-fit:cover"></noscript>
+  </div>
+  <p class="u-meta fg-hint">Scroll, use arrow keys, or swipe to fly through the work</p>
 </section>
 
 <!-- ============ WHAT I DO ============ -->
@@ -426,5 +418,6 @@ html.is-loading,html.is-loading body{overflow:hidden!important}
 </div>
 
 <script src="assets/js/main.js"></script>
+<script type="module" src="assets/js/feature-gallery.js"></script>
 </body>
 </html>

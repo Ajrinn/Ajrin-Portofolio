@@ -240,9 +240,12 @@
 
   /* ---- featured video is static markup in #feature-hero; controls wired in the FEATURED VIDEO block below ---- */
 
-  /* ---- selected grid ---- */
-  $("#work-grid").innerHTML = projects.filter(function (p) { return p.selected; }).map(projCard).join("");
-  attachTilt($$("#work-grid .proj"));
+  /* ---- selected grid (replaced by the 3D gallery in #feature-gallery; kept guarded in case #work-grid returns) ---- */
+  var workGridEl = $("#work-grid");
+  if (workGridEl) {
+    workGridEl.innerHTML = projects.filter(function (p) { return p.selected; }).map(projCard).join("");
+    attachTilt($$("#work-grid .proj"));
+  }
 
   /* ---- services ---- */
   var svcGifs = [
